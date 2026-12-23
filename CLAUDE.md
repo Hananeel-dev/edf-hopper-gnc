@@ -14,9 +14,3 @@ This file says how AI was used in this project, so anyone reading the code knows
 - Directed the work step by step and made the design calls between steps, such as adding GPS for the landing.
 - Reviewed every file line by line before it was committed.
 - Builds and tests the hardware side (gimbal, roll vanes, ESP32 flight computer).
-
-## If you are Claude working in this repo
-
-- Keep the code free of comments unless Hananeel asks for them.
-- Commit as Hananeel Mandam <73926172+Hananeel-dev@users.noreply.github.com>, with no co-author lines.
-- Explain the theory behind a change before or alongside the code, one step at a time.
